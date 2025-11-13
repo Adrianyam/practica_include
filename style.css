@@ -1,0 +1,258 @@
+* { 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+ }  
+ .ancho{
+  width: 1200px;
+  margin: auto;
+ } 
+ .margen {
+  padding: 15px;
+ }
+ body{
+  font-size: 16px;
+  font-weight: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+ }
+ .padrefond {
+  background-color: rgb(214, 255, 241);
+
+ }
+ .logo {
+  width: 200px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 100px;
+ }
+ .logo img {
+  width: 150px;
+  text-align: center;
+ }
+ .textlog {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 600px;
+  text-align: right;
+  font-weight: bold;
+  color: rgb(60, 107, 91);
+ }
+ .menu{
+  margin: auto;
+  width: 500px;
+ }
+ .menu a {
+  color: rgb(60, 107, 91);
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 60px;
+ }
+ .menu a:first-child {
+  background-color: rgb(60, 107, 91);
+  color: white;
+  padding: 10px;
+ }
+.padreimg {
+  background-image: url(imagenes/foto_slide.jpg);
+  height: 400px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.textimg {
+  width: 500px; 
+  margin: auto;
+  text-align: center;
+  margin-top: 150px;
+  color: white;
+}
+.textimg h2 {
+  font-size: 60px;
+  font-weight: lighter;
+}
+.textimg p {
+  font-size: 20px;
+  font-style: italic;
+}
+.textimg a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  background-color: rgb(60, 107, 91);
+  font-size: 14px;
+}
+.con1 {
+  width: 500px;
+  margin: auto;
+  margin-top: 40px;
+  color: #3c6b5b;
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+.mas {
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  color: #264b3f;
+}
+.ancho2 {
+  width: 1000px;
+  margin: auto; 
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.img1 {
+  width: 300px;
+  display: inline-block;
+  vertical-align: top;
+  margin: 20px;
+}
+.img1 img{
+  width: 100%;
+}
+.img1 h2 {
+  color: #264b3f;
+}
+.img1 p{
+  color: #3c6b5b;
+  font-weight: lighter;
+  font-size: 14px;
+}
+.fonbajo {
+  background-color: #264b3f;
+}
+.textbajo {
+  color: white;
+  font-size: 20px;
+  display: inline-block; width: 300px;
+  vertical-align: middle;
+  text-align: center;
+  margin-left: 100px;
+}
+.btnbajo {
+  display: inline-block;
+  vertical-align: middle;
+  width: 200px;
+  text-align: center;
+  background-color: white;
+  padding: 10px;
+  margin-left: 150px;
+}
+.btnbajo a {
+  color: #264b3f;
+  text-decoration: none;
+}
+.color1 {
+  color: #589a92; 
+}
+
+/*aqui comienzo a ver servicios*/
+.cab {
+  background-color: #264b3f;
+  color: white;
+  text-align: center;
+  padding: 40px;
+  font-size: 20px
+}
+.ancho3 {
+  margin: auto;
+  width: 1000px;
+  padding-top: 80px;
+  padding-bottom: 150px;
+  text-align: left;
+}
+.ancho3 h2 {
+  color: #264b3f;
+}
+.ancho3 p {
+  color: #3c6b5b;
+  font-size: 14px;
+  line-height: 20px;
+}
+/*parte de abajo del texto*/
+.ancho4 {
+  margin: auto;
+  width: 1000px;
+  padding-bottom: 100px;
+  text-align: center;
+}
+.ancho4 h2 {
+  font-size: 30px;
+  color: #264b3f;
+}
+.ancho4 p {
+  color: #3c6b5b;
+  font-size: 14px;
+}
+.ancho4 a {
+  color: white;
+  background-color: #3c6b5b;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 15px;
+}
+/*parte del css de contactos*/
+.contactos {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 40px;
+}
+.contactos h2{
+  font-size: 20px;
+  color: #264b3f;
+}
+.contactos p {
+  font-size: 16px;
+  color: #3c6b5b;
+}
+.contform {
+  background-color: #264b3f;
+  margin: auto;
+  width: 1000px;
+  border: 1px black solid;
+}
+
+/*formulario*/
+input {
+  width: 400px;
+  background-color: #3c6b5b;
+  color: white;
+  padding: 15px; 
+  margin-left: 50px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  border: 0px;
+}
+input::placeholder {
+  color: white;
+}
+details {
+  width: 400px;
+  background-color: #3c6b5b;
+  color: white;
+  padding: 15px; 
+  margin-left: 50px;
+  margin-bottom: 30px;
+  line-height: 25px;
+}
+li {
+  padding-left: 15px;
+}
+.top {
+  display: inline-block;
+}
+button {
+  width: 855px;
+  background-color: #589a92;
+  color: white;
+  padding: 15px; 
+  margin-left: 50px;
+  margin-bottom: 30px;
+  border: 0px;
+  margin-top: 20px; 
+}
+
+
